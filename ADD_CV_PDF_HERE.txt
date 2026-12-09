@@ -1,0 +1,2 @@
+Place your final CV PDF in this folder and name it cv.pdf.
+The Download CV button links to cv.pdf.
