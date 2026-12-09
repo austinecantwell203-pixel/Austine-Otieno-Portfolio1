@@ -1,0 +1,12 @@
+/* Subtle motion and reveal effects */
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-content { animation: rise-in .8s ease both; }
+.hero-visual { animation: rise-in 1s .12s ease both; }
+.content-card { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.button, .filter-button, .nav-links a { transition: all .22s ease; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-content, .hero-visual { animation: none; }
+}

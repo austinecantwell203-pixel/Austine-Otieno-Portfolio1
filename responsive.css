@@ -1,0 +1,42 @@
+/* Responsive layouts */
+@media (max-width: 1050px) {
+  .nav-links { gap: 11px; }
+  .nav-links a { font-size: .72rem; }
+  .nav-menu { gap: 12px; }
+  .hero-grid { gap: 35px; }
+}
+@media (max-width: 850px) {
+  .menu-toggle { display: flex; flex-direction: column; gap: 5px; width: 42px; height: 42px; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 9px; cursor: pointer; }
+  .menu-toggle span { display: block; width: 18px; height: 2px; background: var(--text); }
+  .nav-menu { display: none; position: absolute; top: 78px; left: 0; right: 0; padding: 22px 24px; background: var(--surface); border-bottom: 1px solid var(--border); align-items: stretch; flex-direction: column; }
+  .nav-menu.open { display: flex; }
+  .nav-links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .nav-links a { font-size: .9rem; }
+  .theme-toggle { align-self: flex-start; }
+  .hero { min-height: auto; padding: 85px 0 100px; }
+  .hero-grid { grid-template-columns: 1fr .75fr; gap: 25px; }
+  .hero-content h1 { font-size: clamp(2.5rem, 7vw, 4rem); }
+  .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .container { width: min(100% - 34px, var(--container)); }
+  .section { padding: 75px 0; }
+  .section-heading { margin-bottom: 32px; }
+  .hero { padding: 65px 0 85px; }
+  .hero-grid, .about-grid, .contact-grid, .experience-grid { grid-template-columns: 1fr; }
+  .hero-content { order: 1; }
+  .hero-visual { order: 0; max-width: 250px; margin: 0 auto 15px; }
+  .hero-content h1 { font-size: 2.7rem; }
+  .hero-subtitle { font-size: 1.05rem; }
+  .floating-label { left: -12px; bottom: 18px; font-size: .7rem; }
+  .scroll-indicator { display: none; }
+  .card-grid, .interest-list, .about-highlights { grid-template-columns: 1fr; }
+  .opportunity-banner { align-items: flex-start; flex-direction: column; }
+  .nav-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .content-card { padding: 22px; }
+  .footer-links { gap: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
